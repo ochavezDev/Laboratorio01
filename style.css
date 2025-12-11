@@ -1,0 +1,28 @@
+:root {
+    /* Variables CSS para colores */
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --accent-color: #007bff;
+}
+
+/* Estilos para Modo Oscuro activado por clase */
+body.dark-mode {
+    --bg-color: #1a1a1a;
+    --text-color: #f0f0f0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transición suave */
+}
+
+/* 🏆 Logro 2: Microinteracciones */
+button, a {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover, a:hover {
+    transform: scale(1.05); /* Efecto de crecimiento */
+    opacity: 0.8;
+}
